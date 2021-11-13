@@ -48,6 +48,7 @@ Balance
 
 ### Trade
 Syntax: https://dicing.io/API.aspx?key=yourkey&tradeuser=bob&tradevalue=420
+
 Usage: For transferring ROLLS to different Dicing accounts. The above would transfer Bob 420 ROLLS from your available balance
 
 Values Returned:
