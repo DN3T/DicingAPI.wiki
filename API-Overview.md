@@ -12,16 +12,17 @@ All API Rolls including bets cost 1 ROLLS to perform and are deducted from your 
 Syntax: https://dicing.io/API.aspx?key=yourkey&roll=1&clientseed=fhqwhgads
 ClientSeed is an optional parameter and one will be generated if not specified.
 
-### Values returned:
+Values returned:
 
 Username
 RollID
 Result
+
 ### APIBet
 Syntax: https://dicing.io/API.aspx?key=yourkey&clientseed=fhqwhgads&betvalue=420&bettype=over&uonumber=69
 The above would place a bet of 420 rolls on the result being over 69
 
-### Values returned:
+Values returned:
 
 Username
 GameID
@@ -36,7 +37,7 @@ Winnings
 ### APIBalance
 Syntax: https://dicing.io/API.aspx?key=yourkey&balance = 1
 
-### Values returned:
+Values returned:
 
 Username
 Balance
@@ -45,7 +46,7 @@ Balance
 Syntax: https://dicing.io/API.aspx?key=yourkey&tradeuser=bob&tradevalue=420
 The above would transfer Bob 420 ROLLS from your available balance
 
-### Values Returned:
+Values Returned:
 
 Username
 Amount
@@ -54,7 +55,7 @@ TradingUsername
 ### APINextServerSeed
 Syntax https://dicing.io/API.aspx?key=yourkey&serverseed=1
 
-### Values Returned:
+Values Returned:
 
 Username
 Seed
