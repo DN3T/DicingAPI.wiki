@@ -38,6 +38,7 @@ Winnings
 
 ### Balance
 Syntax: https://dicing.io/API.aspx?key=yourkey&balance = 1
+
 Usage: Returns your ROLLS balance
 
 Values returned:
@@ -57,6 +58,7 @@ TradingUsername
 
 ### NextServerSeed
 Syntax: https://dicing.io/API.aspx?key=yourkey&serverseed=1
+
 Usage: Returns the hash of the next server seed that will be used when you call the API
 
 Values Returned:
