@@ -1,10 +1,10 @@
-**API Documentation**
+**Dicing.IO API Documentation**
 
-Through our JSON API you can perform provably fair rolls, transfer ROLLS to other users and interface with the house dice pragmatically. All requests should start with https://dicing.io/API.aspx?key=yourkey
+Through our JSON API you can perform provably fair dice rolls.
 
-You can activate your API key over at https://dicing.io/APIkey.aspx
+Aquire your API key over at: https://dicing.io/APIkey.aspx
 
-All API Rolls including bets cost 1 ROLLS to perform and are deducted from your Dicing.IO balance.
+API requests are funded by the ROLLS utility token. All API requests cost 1 ROLL to perform.
 
 # Types of request
 
