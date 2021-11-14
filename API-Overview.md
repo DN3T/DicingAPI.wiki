@@ -23,6 +23,7 @@ ClientSeed
 
 
 Nonce
+
 RollHash
 
 Result
