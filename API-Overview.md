@@ -15,9 +15,16 @@ Usage: Generates a provably fair dice roll. ClientSeed is an optional parameter 
 
 Values returned:
 
-Username
-RollID
+ServerSeed
+ServerSeedHashed
+ClientSeed
+Nonce
+RollHash
 Result
+RollID
+GameID
+PlayerID
+OneToSixResult
 
 ### Bet
 Syntax: https://dicing.io/API.aspx?key=yourkey&clientseed=fhqwhgads&betvalue=420&bettype=over&uonumber=69
