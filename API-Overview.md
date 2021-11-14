@@ -16,14 +16,23 @@ Usage: Generates a provably fair dice roll. ClientSeed is an optional parameter 
 Values returned:
 
 ServerSeed
+
 ServerSeedHashed
+
 ClientSeed
+
+
 Nonce
 RollHash
+
 Result
+
 RollID
+
 GameID
+
 PlayerID
+
 OneToSixResult
 
 ### Bet
