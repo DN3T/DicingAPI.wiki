@@ -33,7 +33,9 @@ GameID
 
 PlayerID
 
-OneToSixResult
+OneToSixResult*
+
+*If you only want to return a dice roll result of 1-6 you can specify "&response_format=1" as an additional parameter
 
 ### Bet
 Syntax: https://dicing.io/API.aspx?key=yourkey&clientseed=fhqwhgads&betvalue=420&bettype=over&uonumber=69
