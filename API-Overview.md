@@ -43,6 +43,7 @@ Usage: A way of interacting pragmatically with the house dice. The above would p
 Values returned:
 
 Username
+
 GameID
 
 RollID
