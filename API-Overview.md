@@ -44,12 +44,19 @@ Values returned:
 
 Username
 GameID
+
 RollID
+
 UnderOver
+
 BetPlacement
+
 NumberResult
+
 GameResult
+
 BetValue
+
 Winnings
 
 ### Balance
@@ -60,6 +67,7 @@ Usage: Returns your ROLLS balance
 Values returned:
 
 Username
+
 Balance
 
 ### Trade
@@ -70,7 +78,9 @@ Usage: For transferring ROLLS to different Dicing accounts. The above would tran
 Values Returned:
 
 Username
+
 Amount
+
 TradingUsername
 
 ### NextServerSeed
@@ -81,4 +91,5 @@ Usage: Returns the hash of the next server seed that will be used when you call 
 Values Returned:
 
 Username
+
 Seed
