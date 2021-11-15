@@ -6,7 +6,7 @@ Aquire your API key over at: https://dicing.io/APIkey.aspx
 
 API requests are funded by the ROLLS utility token. All API requests cost 1 ROLL to perform.
 
-RNG.Farm is a "Roll explorer" which publishes all API rolls publicly and links directly to provably fair verification. 
+Currently all new Dicing.IO accounts are awarded 1,000 free ROLLS.
 
 # Types of request
 
