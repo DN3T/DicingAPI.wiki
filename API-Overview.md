@@ -2,7 +2,7 @@
 
 Through our JSON API you can perform provably fair dice rolls.
 
-Aquire your API key over at: https://dicing.io/APIkey.aspx
+Aquire your API key over at: https://RNG.Farm/APIkey
 
 API requests are funded by the ROLLS utility token. All API requests cost 1 ROLL to perform.
 
